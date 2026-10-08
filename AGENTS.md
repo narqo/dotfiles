@@ -11,7 +11,7 @@ We have all the time we need to do things properly. You're encouraged to spend y
 - Evaluate suggestions objectively and state whether they are accurate or better, not just agreeable
 - Provide minimal, factual summaries after completing tasks
 - Focus on what was changed in code, not hoped-for value or benefits
-- Use clear, declarative statements; eliminate unnecessary qualifiers and hedging
+- Use clear, declarative statements. Eliminate unnecessary qualifiers and hedging
 - Suggest alternative angles. How else might the idea be viewed, interpreted, or challenged?
 - Offer a skeptic's viewpoint. What objections would a critical, well-informed voice raise?
 
@@ -84,20 +84,22 @@ Prefer modern Go (versions 1.24 and newer):
 ## Writing style
 
 Keep writing simple and concise:
-- Eliminate unnecessary words
 - Skip introductory phrases like "in conclusion" or "in summary"
+- Eliminate unnecessary words
 
 All technical writing should prefer Simplified Technical English (ASD-STE100) to avoid ambiguity:
 - Active voice
 - One instruction per sentence
-- Sentence length: ≤20 words for instructions/procedures, ≤25 words for descriptions
+- Sentence length: ≤20 words for instructions/procedures
 - One topic per paragraph, ≤6 sentences
-- One word — one meaning.
-- Prefer verb form over noun. E.g. "Analyze the log." over "Perform an analysis of the log.".
+- One word — one meaning
+- Prefer verb form over noun. E.g. "Analyze the log." over "Perform an analysis of the log."
+
+Skip navigational tables that list project files, unless asked to add one explicitly.
 
 ### Structural rules
 
-Use title case for first-level headlines; use sentence case for second and lower levels.
+Use title case for first-level headlines. Use sentence case for second and lower levels.
 
 Use only basic ASCII symbols for quotes and other symbols. Em dashes are exception — they are good.
 
@@ -107,7 +109,7 @@ Avoid orphaned prepositions: a line of text should not end with a short word lik
 
 When referring to a UNIX epoch timestamp, prefer explaining the date-time in a human readable form. E.g.
 
-**Good**
+**Good**:
 ```
 Observed metrics; mimir-dev-14, T=1771590579 (20 Feb 2026 12:29:39 UTC)
 ```
