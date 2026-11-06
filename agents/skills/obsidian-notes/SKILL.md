@@ -64,7 +64,7 @@ Infer `repository` from `git remote get-url origin` in the current working direc
 
 - Use lowercase kebab-case: `notes-block-builder.md`, `query-gap-analysis.md`.
 - Prefix with a namespace when useful: `rpi4-`, `mimir-`.
-- Prefix with a category when useful: `notes-`, `runbook-`, `debug-`.
+- Prefix with a category when useful: `notes-`, `runbook-`, `debug-`; avoid category names longer than six chars.
 
 ## Workflow
 
