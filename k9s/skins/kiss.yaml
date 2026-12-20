@@ -37,13 +37,14 @@ k9s:
       bgColor: default
       activeColor: default
     status:
-      newColor: default
-      modifyColor: default
-      addColor: default
-      errorColor: default
-      highlightColor: default
-      killColor: default
-      completedColor: default
+      newColor: black
+      modifyColor: black
+      addColor: black
+      errorColor: black
+      highlightColor: black
+      killColor: black
+      completedColor: black
+      pendingColor: black
     title:
       fgColor: default
       bgColor: default
@@ -54,8 +55,8 @@ k9s:
     table:
       fgColor: default
       bgColor: default
-      cursorFgColor: default
-      cursorBfColor: default
+      cursorFgColor: white
+      cursorBgColor: "#b294bb"
       header:
         fgColor: default
         bgColor: default
